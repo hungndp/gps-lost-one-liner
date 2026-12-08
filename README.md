@@ -6,9 +6,9 @@
 
 The funniest single line a GPS could say to a driver who is completely lost, for make.fun's "The GPS Has No Idea Where You Are" bounty ($2 in USDC).
 
-The line `main.py` writes to `/output/entry.txt` (111 characters, no trailing newline):
+The line `main.py` writes to `/output/entry.txt` (154 characters, no trailing newline):
 
-> Continue straight for 9 miles. There is no road. There is, however, a very confident badger. Follow the badger.
+> I lost you 26 miles ago, outside the petrol station. Your wife has called 11 times in the last hour from the wedding, and I keep sending her to voicemail.
 
 ## Run it
 
